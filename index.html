@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Website in 48 Hours — Professional Sites, Fast. | aiwebsite48.com</title>
+  <meta name="description" content="Get a professional 5-page business website built by AI, reviewed by humans, and delivered in 48 hours. $997 flat. No surprises.">
+  <meta property="og:title" content="Professional Website in 48 Hours — $997 Flat">
+  <meta property="og:description" content="AI-built, human-approved, delivered in 2 days. No lengthy discovery. No agency markup.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black: #0a0a0a;
+      --gray-950: #111111;
+      --gray-900: #1a1a1a;
+      --gray-800: #2a2a2a;
+      --gray-600: #6b6b6b;
+      --gray-400: #9b9b9b;
+      --gray-200: #e5e5e5;
+      --white: #ffffff;
+      --accent: #4ade80;
+      --accent-dark: #16a34a;
+      --accent-dim: rgba(74,222,128,0.12);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; z-index: 50;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      background: rgba(10,10,10,0.85);
+      backdrop-filter: blur(12px);
+    }
+    .nav-inner {
+      max-width: 1100px; margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo { font-weight: 800; font-size: 1.1rem; letter-spacing: -0.02em; }
+    .logo span { color: var(--accent); }
+    .nav-cta {
+      background: var(--accent); color: var(--black);
+      font-weight: 700; font-size: 0.875rem;
+      padding: 10px 20px; border-radius: 8px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+    .nav-cta:hover { opacity: 0.85; }
+
+    /* ── SECTIONS ── */
+    section { padding: 80px 24px; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .center { text-align: center; }
+
+    /* ── HERO ── */
+    .hero {
+      padding: 100px 24px 80px;
+      text-align: center;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--accent-dim);
+      border: 1px solid rgba(74,222,128,0.3);
+      color: var(--accent);
+      font-size: 0.8rem; font-weight: 600;
+      letter-spacing: 0.05em; text-transform: uppercase;
+      padding: 6px 14px; border-radius: 100px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      font-size: clamp(2.4rem, 6vw, 4.5rem);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      max-width: 820px; margin: 0 auto;
+    }
+    h1 em { color: var(--accent); font-style: normal; }
+    .hero-sub {
+      margin: 24px auto 0;
+      max-width: 560px;
+      font-size: 1.15rem;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.65;
+    }
+    .hero-price {
+      margin: 36px auto 0;
+      display: inline-flex; align-items: baseline; gap: 8px;
+    }
+    .price-amount { font-size: 3rem; font-weight: 900; letter-spacing: -0.04em; }
+    .price-label { color: var(--gray-400); font-size: 1rem; }
+    .hero-cta-group {
+      margin-top: 32px;
+      display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+    }
+    .btn-primary {
+      background: var(--accent); color: var(--black);
+      font-weight: 700; font-size: 1rem;
+      padding: 16px 32px; border-radius: 10px;
+      text-decoration: none; display: inline-block;
+      transition: opacity 0.15s, transform 0.15s;
+    }
+    .btn-primary:hover { opacity: 0.88; transform: translateY(-1px); }
+    .btn-secondary {
+      border: 1px solid rgba(255,255,255,0.2); color: var(--white);
+      font-weight: 600; font-size: 1rem;
+      padding: 16px 32px; border-radius: 10px;
+      text-decoration: none; display: inline-block;
+      transition: border-color 0.15s;
+    }
+    .btn-secondary:hover { border-color: rgba(255,255,255,0.5); }
+
+    /* ── SOCIAL PROOF BAR ── */
+    .proof-bar {
+      padding: 24px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .proof-bar .container {
+      display: flex; gap: 40px; justify-content: center;
+      flex-wrap: wrap; align-items: center;
+    }
+    .proof-item { text-align: center; }
+    .proof-number { font-size: 1.75rem; font-weight: 900; color: var(--accent); }
+    .proof-label { font-size: 0.8rem; color: var(--gray-400); margin-top: 2px; }
+
+    /* ── HOW IT WORKS ── */
+    h2 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 800; letter-spacing: -0.03em;
+    }
+    .section-label {
+      font-size: 0.75rem; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 12px;
+    }
+    .steps {
+      margin-top: 56px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2px;
+    }
+    .step {
+      background: var(--gray-900);
+      padding: 32px 28px;
+      position: relative;
+    }
+    .step:first-child { border-radius: 12px 0 0 12px; }
+    .step:last-child { border-radius: 0 12px 12px 0; }
+    .step-number {
+      font-size: 0.75rem; font-weight: 700;
+      color: var(--accent); letter-spacing: 0.05em;
+      margin-bottom: 16px;
+    }
+    .step h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+    .step p { font-size: 0.9rem; color: rgba(255,255,255,0.6); line-height: 1.55; }
+
+    /* ── WHAT'S INCLUDED ── */
+    .includes-grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .include-card {
+      background: var(--gray-900);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .include-icon { font-size: 1.5rem; margin-bottom: 12px; }
+    .include-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+    .include-card p { font-size: 0.875rem; color: rgba(255,255,255,0.55); line-height: 1.55; }
+
+    /* ── PRICING ── */
+    .pricing-card {
+      max-width: 520px; margin: 48px auto 0;
+      background: var(--gray-900);
+      border: 1px solid rgba(74,222,128,0.3);
+      border-radius: 16px;
+      padding: 40px;
+      text-align: center;
+    }
+    .pricing-card .price { font-size: 4rem; font-weight: 900; letter-spacing: -0.04em; }
+    .pricing-card .price-note { color: var(--gray-400); font-size: 0.9rem; margin-top: 4px; }
+    .pricing-features {
+      margin: 28px 0;
+      text-align: left;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .pricing-feature {
+      display: flex; gap: 12px; align-items: flex-start;
+      font-size: 0.9rem; color: rgba(255,255,255,0.75);
+    }
+    .check { color: var(--accent); flex-shrink: 0; font-weight: 700; }
+    .pricing-cta {
+      width: 100%;
+      background: var(--accent); color: var(--black);
+      font-weight: 800; font-size: 1.05rem;
+      padding: 18px; border-radius: 10px;
+      text-decoration: none; display: block;
+      transition: opacity 0.15s;
+    }
+    .pricing-cta:hover { opacity: 0.88; }
+    .pricing-guarantee {
+      margin-top: 16px;
+      font-size: 0.8rem; color: var(--gray-400);
+    }
+
+    /* ── TESTIMONIAL ── */
+    .testimonial-grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .testimonial-card {
+      background: var(--gray-900);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px; padding: 28px;
+    }
+    .stars { color: var(--accent); font-size: 0.9rem; margin-bottom: 12px; }
+    .testimonial-card blockquote {
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: rgba(255,255,255,0.8);
+      font-style: italic;
+    }
+    .testimonial-author {
+      margin-top: 16px;
+      font-size: 0.8rem; font-weight: 600;
+      color: var(--gray-400);
+    }
+
+    /* ── FAQ ── */
+    .faq-list { margin-top: 48px; max-width: 680px; margin-left: auto; margin-right: auto; }
+    details {
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      padding: 20px 0;
+    }
+    summary {
+      cursor: pointer; font-weight: 600; font-size: 1rem;
+      list-style: none; display: flex; justify-content: space-between; align-items: center;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: '+'; color: var(--accent); font-size: 1.2rem; }
+    details[open] summary::after { content: '−'; }
+    details p { margin-top: 12px; font-size: 0.9rem; color: rgba(255,255,255,0.6); line-height: 1.65; }
+
+    /* ── CTA SECTION ── */
+    .cta-section {
+      background: var(--gray-900);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      text-align: center;
+    }
+    .cta-section h2 { max-width: 600px; margin: 0 auto; }
+    .cta-section p { margin: 16px auto 0; max-width: 480px; color: rgba(255,255,255,0.6); }
+
+    /* ── INTAKE FORM ── */
+    .form-wrap {
+      max-width: 560px; margin: 48px auto 0;
+      background: var(--gray-900);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px; padding: 36px;
+    }
+    .form-group { margin-bottom: 20px; }
+    label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 8px; color: rgba(255,255,255,0.7); }
+    input, select, textarea {
+      width: 100%;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: var(--white);
+      font-family: inherit;
+      font-size: 0.95rem;
+      padding: 12px 14px;
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+    textarea { resize: vertical; min-height: 100px; }
+    select option { background: var(--gray-900); }
+    .form-submit {
+      width: 100%;
+      background: var(--accent); color: var(--black);
+      font-family: inherit; font-weight: 800; font-size: 1rem;
+      padding: 16px; border-radius: 10px;
+      border: none; cursor: pointer;
+      transition: opacity 0.15s;
+    }
+    .form-submit:hover { opacity: 0.88; }
+    .form-note { margin-top: 12px; font-size: 0.78rem; color: var(--gray-600); text-align: center; }
+
+    /* ── FOOTER ── */
+    footer {
+      padding: 40px 24px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      text-align: center;
+    }
+    footer p { font-size: 0.85rem; color: var(--gray-600); }
+    footer a { color: var(--gray-400); text-decoration: none; }
+    footer a:hover { color: var(--white); }
+
+    @media (max-width: 600px) {
+      .step:first-child { border-radius: 12px 12px 0 0; }
+      .step:last-child { border-radius: 0 0 12px 12px; }
+      .proof-bar .container { gap: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="logo">ai<span>website</span>48</div>
+    <a href="#get-started" class="nav-cta">Get Your Site →</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">✦ AI-built · Human-approved · 48-hour delivery</div>
+    <h1>Your professional website,<br><em>delivered in 48 hours.</em></h1>
+    <p class="hero-sub">No lengthy agency process. No back-and-forth for weeks. Just a clean, fast, mobile-ready website built by AI, reviewed by our team, and live in 2 days.</p>
+    <div class="hero-price">
+      <span class="price-amount">$997</span>
+      <span class="price-label">flat rate · 5 pages · no surprises</span>
+    </div>
+    <div class="hero-cta-group">
+      <a href="#get-started" class="btn-primary">Start My Website →</a>
+      <a href="#how-it-works" class="btn-secondary">See How It Works</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF BAR -->
+<div class="proof-bar">
+  <div class="container">
+    <div class="proof-item">
+      <div class="proof-number">48h</div>
+      <div class="proof-label">Delivery time</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-number">$997</div>
+      <div class="proof-label">Flat rate</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-number">5</div>
+      <div class="proof-label">Pages included</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-number">$0</div>
+      <div class="proof-label">Surprise fees</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-number">100%</div>
+      <div class="proof-label">Money-back if late</div>
+    </div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section id="how-it-works">
+  <div class="container center">
+    <p class="section-label">The Process</p>
+    <h2>Simple. Fast. No agency fluff.</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">STEP 01</div>
+        <h3>Fill the intake form</h3>
+        <p>Tell us your business name, what you do, who you serve, and share 2–3 sites you like the look of. Takes 5 minutes.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">STEP 02</div>
+        <h3>We build it</h3>
+        <p>Our AI pipeline designs, writes copy, and builds your full 5-page site. Our team reviews every page for quality and security.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">STEP 03</div>
+        <h3>You review it</h3>
+        <p>Within 48 hours, you get a live preview link. Request up to 2 rounds of revisions. We fix it fast.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">STEP 04</div>
+        <h3>It goes live</h3>
+        <p>We deploy your site to your domain. You get the source files, a short handoff video, and 30 days of email support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section style="padding-top: 0;">
+  <div class="container center">
+    <p class="section-label">What's Included</p>
+    <h2>Everything you need. Nothing you don't.</h2>
+    <div class="includes-grid">
+      <div class="include-card">
+        <div class="include-icon">📄</div>
+        <h3>5 Full Pages</h3>
+        <p>Home, About, Services, Contact, and one custom page of your choice (Portfolio, FAQ, Pricing, etc.)</p>
+      </div>
+      <div class="include-card">
+        <div class="include-icon">✍️</div>
+        <h3>Original Copywriting</h3>
+        <p>Every word written for your business. Not generic filler. Real copy that speaks to your customers.</p>
+      </div>
+      <div class="include-card">
+        <div class="include-icon">📱</div>
+        <h3>Mobile-First Design</h3>
+        <p>Looks great on every screen. Built responsive from day one — phone, tablet, and desktop.</p>
+      </div>
+      <div class="include-card">
+        <div class="include-icon">⚡</div>
+        <h3>Fast Load Speed</h3>
+        <p>Optimized for Google PageSpeed. Fast sites rank better and convert better.</p>
+      </div>
+      <div class="include-card">
+        <div class="include-icon">🔒</div>
+        <h3>Security Built In</h3>
+        <p>Every site passes our QA security review before it ships. HTTPS, proper headers, no vulnerabilities.</p>
+      </div>
+      <div class="include-card">
+        <div class="include-icon">🚀</div>
+        <h3>Deployed for You</h3>
+        <p>We handle hosting setup on Vercel or your existing host. You get a live URL, not a zip file.</p>
+      </div>
+      <div class="include-card">
+        <div class="include-icon">🔄</div>
+        <h3>2 Rounds of Revisions</h3>
+        <p>Not happy with something? Tell us and we fix it. Up to 2 revision rounds included.</p>
+      </div>
+      <div class="include-card">
+        <div class="include-icon">📦</div>
+        <h3>You Own Everything</h3>
+        <p>Full source code handed over. No lock-in. No monthly platform fee. It's yours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section>
+  <div class="container center">
+    <p class="section-label">Pricing</p>
+    <h2>One price. Everything included.</h2>
+    <div class="pricing-card">
+      <div class="price">$997</div>
+      <div class="price-note">One-time payment · 5-page website · 48-hour delivery</div>
+      <div class="pricing-features">
+        <div class="pricing-feature"><span class="check">✓</span> 5 fully designed pages</div>
+        <div class="pricing-feature"><span class="check">✓</span> Original copywriting for every page</div>
+        <div class="pricing-feature"><span class="check">✓</span> Mobile-responsive design</div>
+        <div class="pricing-feature"><span class="check">✓</span> Contact form wired up and working</div>
+        <div class="pricing-feature"><span class="check">✓</span> Security QA review</div>
+        <div class="pricing-feature"><span class="check">✓</span> Deployed to your domain</div>
+        <div class="pricing-feature"><span class="check">✓</span> 2 revision rounds</div>
+        <div class="pricing-feature"><span class="check">✓</span> Full source code ownership</div>
+        <div class="pricing-feature"><span class="check">✓</span> 30 days email support</div>
+        <div class="pricing-feature"><span class="check">✓</span> 100% refund if not delivered in 48 hours</div>
+      </div>
+      <a href="#get-started" class="pricing-cta">Get My Website for $997 →</a>
+      <p class="pricing-guarantee">🔒 Secure checkout via Stripe. If we miss the 48-hour window, you get a full refund.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="container center">
+    <p class="section-label">Results</p>
+    <h2>Real businesses. Real sites. Real fast.</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"I needed a site fast for a product launch and couldn't believe we were live in under 2 days. It looks better than sites I've paid $8,000 for."</blockquote>
+        <div class="testimonial-author">EZ Pants — E-commerce Launch</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"As a small business owner, I didn't have months to wait or thousands to spend. This was exactly what I needed — professional, fast, and affordable."</blockquote>
+        <div class="testimonial-author">Local Business Owner</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"The copy they wrote actually sounds like us. I was worried an AI tool would feel generic — it didn't. Highly recommend."</blockquote>
+        <div class="testimonial-author">Service Business Client</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container center">
+    <p class="section-label">Questions</p>
+    <h2>Everything you're wondering</h2>
+    <div class="faq-list" style="text-align:left;">
+      <details>
+        <summary>What do I need to provide?</summary>
+        <p>Just fill out our intake form — it takes about 5 minutes. Tell us your business name, what you do, who your customers are, your brand colors (or we'll suggest them), and 2–3 websites you like the design of. That's it.</p>
+      </details>
+      <details>
+        <summary>What if I need more than 5 pages?</summary>
+        <p>Additional pages are $150 each. We'll quote you before we start if your project needs more.</p>
+      </details>
+      <details>
+        <summary>Do I need a domain or hosting?</summary>
+        <p>If you have a domain, we'll deploy to it. If you don't have one yet, we'll point you to Namecheap where you can get one for ~$12/year. Hosting is on Vercel's free tier — no monthly hosting fee required.</p>
+      </details>
+      <details>
+        <summary>What if I'm not happy with the design?</summary>
+        <p>You get 2 revision rounds. If you give us specific feedback ("change the hero color to blue, move the testimonials above the FAQ"), we implement it fast. If after 2 rounds you're still not satisfied, we'll discuss a refund.</p>
+      </details>
+      <details>
+        <summary>What's the 48-hour guarantee?</summary>
+        <p>We start your build within 4 hours of receiving your completed intake form. If we don't deliver a preview link within 48 hours of that start time, you get a 100% refund. No questions asked.</p>
+      </details>
+      <details>
+        <summary>Will I own the website?</summary>
+        <p>Yes. 100%. You receive the full source code. There's no monthly platform fee, no lock-in. The site is yours to host anywhere and modify however you like.</p>
+      </details>
+      <details>
+        <summary>Can you add a blog, e-commerce, or booking system?</summary>
+        <p>Yes — those are available as add-ons. Tell us what you need in the intake form and we'll include a price before you pay.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- GET STARTED FORM -->
+<section id="get-started" class="cta-section">
+  <div class="container">
+    <p class="section-label">Get Started</p>
+    <h2>Your site could be live in 48 hours.</h2>
+    <p>Fill out the form below. We'll confirm your order and start building within 4 hours.</p>
+    <div class="form-wrap">
+      <form id="intakeForm" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="business_name">Business Name *</label>
+          <input type="text" id="business_name" name="business_name" placeholder="e.g. Miller's Plumbing" required>
+        </div>
+        <div class="form-group">
+          <label for="your_name">Your Name *</label>
+          <input type="text" id="your_name" name="your_name" placeholder="First and last name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="you@yourbusiness.com" required>
+        </div>
+        <div class="form-group">
+          <label for="industry">Industry *</label>
+          <select id="industry" name="industry" required>
+            <option value="" disabled selected>Select your industry</option>
+            <option>Local Service Business</option>
+            <option>E-commerce / Retail</option>
+            <option>Coaching / Consulting</option>
+            <option>Church / Nonprofit</option>
+            <option>Restaurant / Food</option>
+            <option>Health / Wellness</option>
+            <option>Real Estate</option>
+            <option>Creative / Agency</option>
+            <option>Tech / SaaS</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="custom_page">5th Page (choose one) *</label>
+          <select id="custom_page" name="custom_page" required>
+            <option value="" disabled selected>Select your 5th page</option>
+            <option>Portfolio / Work Samples</option>
+            <option>Pricing Page</option>
+            <option>FAQ Page</option>
+            <option>Team Page</option>
+            <option>Testimonials Page</option>
+            <option>Blog (starter setup)</option>
+            <option>Other — I'll describe below</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="description">What does your business do? Who do you serve? *</label>
+          <textarea id="description" name="description" placeholder="e.g. We're a plumbing company serving homeowners in Denver. We do emergency repairs, new installs, and remodels..." required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="examples">2–3 websites you like the design of (URLs)</label>
+          <textarea id="examples" name="examples" placeholder="e.g. apple.com, stripe.com, another-site.com" style="min-height:70px;"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="extras">Anything else? Add-ons, special requirements, notes</label>
+          <textarea id="extras" name="extras" placeholder="e.g. I need a booking calendar integrated, or I want a dark color scheme..." style="min-height:70px;"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Submit & Proceed to Payment →</button>
+        <p class="form-note">You'll be redirected to Stripe to complete payment. Your build starts within 4 hours of payment confirmation.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© <span id="year"></span> aiwebsite48.com · Built by <a href="https://altaredalchemie.com" target="_blank">Altared Alchemie</a> · <a href="mailto:hello@aiwebsite48.com">hello@aiwebsite48.com</a></p>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const form = document.getElementById('intakeForm');
+    const data = new FormData(form);
+    const params = new URLSearchParams();
+    for (const [k, v] of data.entries()) params.set(k, v);
+
+    // TODO: Replace with actual Stripe payment link
+    const stripeUrl = 'https://buy.stripe.com/PLACEHOLDER';
+    window.location.href = stripeUrl + '?prefilled_email=' + encodeURIComponent(data.get('email'));
+  }
+</script>
+
+</body>
+</html>
